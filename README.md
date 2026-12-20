@@ -4,7 +4,11 @@
 > **NASA Space Apps Challenge 2026 Submission**  
 > **Challenge Title:** *Abandoned but not Forgotten: Storytelling about NASA's Discarded Equipment on the Moon and Mars*  
 > **Live Website:** [https://last-words1.vercel.app/](https://last-words1.vercel.app/)  
-> **Source Code:** [https://github.com/SakkuruBhomic/last-words](https://github.com/SakkuruBhomic/last-words)  
+> **Source Code:** [https://github.com/SakkuruBhomic/last-words](https://github.com/SakkuruBhomic/last-words)
+>
+## Getting started
+
+The Dockerfile uses Node.js 20. With Node.js and npm installed, clone this repository, run `npm ci` and then `npm run dev`. Open [http://localhost:3000](http://localhost:3000) in a browser.
 
 ---
 
@@ -50,7 +54,7 @@ Two machines on the site are **not silent**:
 
 - **Calm Mode:** A visible toggle in the header stops all non-essential animations, keyframe drifts, and sound effects; automatically activated when `prefers-reduced-motion` is detected.
 - **Text Scaler (A A A):** One-click toggle between Normal (20px), Large (22px), and Extra Large (24px) base typography.
-- **Privacy & Kid Safety:** Zero trackers, zero ads, zero external third-party scripts, and zero network calls. All progress is stored strictly in client-side `localStorage` wrapped in protective `try/catch` blocks.
+- **Privacy & Kid Safety:**  All progress is stored strictly in client-side `localStorage` wrapped in protective `try/catch` blocks.
 - **Screen Reader Support:** Full story text is preserved in the DOM using `sr-only` accessibility classes. Speeches use `aria-live="off"` so screen readers are never interrupted.
 - **Touch-Friendly Pillow Targets:** Minimum 64px tap targets in kid mode and 44px in Mission Control mode.
 
